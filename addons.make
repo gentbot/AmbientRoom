@@ -1,0 +1,12 @@
+ofxAssimpModelLoader
+ofxColorPalette
+ofxDOF
+ofxFftKISS
+ofxGui
+ofxLibwebsockets
+ofxOpenCv
+ofxOsc
+ofxPocoNetwork
+ofxPostProcessing
+ofxRemoteUI
+ofxXmlSettings
